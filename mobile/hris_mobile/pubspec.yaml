@@ -1,0 +1,58 @@
+name: hris_mobile
+description: "HRIS Management Mobile App - Employee Self-Service"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: any
+  google_fonts: any
+  shimmer: any
+  cached_network_image: any
+
+  # State Management
+  flutter_bloc: any
+  equatable: any
+
+  # Networking
+  dio: any
+  pretty_dio_logger: any
+
+  # Realtime (WebSocket)
+  web_socket_channel: any
+
+  # Storage
+  flutter_secure_storage: any
+  shared_preferences: any
+
+  # Navigation
+  go_router: any
+
+  # Utils
+  intl: any
+  json_annotation: any
+  flutter_local_notifications: any
+  fl_chart: any
+  image_picker: any
+  pusher_channels_flutter: ^2.6.0
+  firebase_core: ^4.9.0
+  firebase_messaging: ^16.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  build_runner: any
+  json_serializable: any
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
